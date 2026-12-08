@@ -1,0 +1,14 @@
+# Hi, I'm Jainil Patel 👋
+
+Aspiring DevOps Engineer with 3+ years of NOC engineering experience.
+
+- 🎓 CCNA | Advanced Diploma, Computer Systems Technician & Networking (St. Clair College)
+- 🔧 Background: network operations, IT support, Microsoft 365 administration
+- 🌱 Currently building DevOps and automation projects
+
+## Tools used in my projects
+Python · Linux · Git · GitHub Actions · Docker
+
+## Featured Project
+**[Network Health Monitor](https://github.com/jainilpatelwork-lgtm/network-health-monitor)**: ping and TCP checks with state-change alerts, unit tests and CI.
+
