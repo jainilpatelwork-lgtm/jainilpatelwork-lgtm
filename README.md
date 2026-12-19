@@ -12,3 +12,5 @@ Python · Linux · Git · GitHub Actions · Docker
 ## Featured Project
 **[Network Health Monitor](https://github.com/jainilpatelwork-lgtm/network-health-monitor)**: ping and TCP checks with state-change alerts, unit tests and CI.
 
+
+**[Monitoring Stack](https://github.com/jainilpatelwork-lgtm/monitoring-stack)**: Prometheus and Grafana dashboard for network checks, run with containers and CI.
