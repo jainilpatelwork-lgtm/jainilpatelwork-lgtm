@@ -7,7 +7,7 @@ Aspiring DevOps Engineer with 3+ years of NOC engineering experience.
 - 🌱 Currently building DevOps and automation projects
 
 ## Tools used in my projects
-Python · Linux · Git · GitHub Actions · Docker · Prometheus · Grafana · Terraform · Ansible
+Python · Linux · Git · GitHub Actions · Docker · Prometheus · Grafana · Terraform · Ansible · GHCR
 
 ## Featured Projects
 **[Network Health Monitor](https://github.com/jainilpatelwork-lgtm/network-health-monitor)**: ping and TCP checks with state-change alerts, unit tests and CI.
@@ -16,3 +16,5 @@ Python · Linux · Git · GitHub Actions · Docker · Prometheus · Grafana · T
 **[Monitoring Stack](https://github.com/jainilpatelwork-lgtm/monitoring-stack)**: Prometheus and Grafana dashboard for network checks, run with containers and CI.
 
 **[Infrastructure Automation](https://github.com/jainilpatelwork-lgtm/infrastructure-automation)**: Terraform builds two servers and Ansible configures them, with CI validation.
+
+**[CI/CD Pipeline](https://github.com/jainilpatelwork-lgtm/cicd-pipeline)**: GitHub Actions tests a Python service, builds a Docker image and publishes it to GitHub Container Registry.
